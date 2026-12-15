@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+  <h1>Student Management</h1>
+
+  <input type="number" id="id" placeholder="Student ID">
+  <input type="text" id="name" placeholder="Student Name">
+  <input type="number" id="age" placeholder="Student Age">
+  <select id="gender">
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+  </select>
+
+  <button id="submitBtn" onclick="saveStudent()">Add Student</button>
+  <button id="cancelBtn" onclick="resetForm()" style="display:none;background:#777">Cancel</button>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Name</th><th>Age</th><th>Gender</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
